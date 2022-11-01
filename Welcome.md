@@ -4,7 +4,7 @@ We have gone very in-depth into the programming language of Java. We ended up fi
 
 Follow along with my journey down below! ⬇️
 
-The rules for my project : [My Contract] (https://docs.google.com/document/d/1UTSV1t0Nx7YHA0ebtnPE1au1uPkTvLWuBPCwAwVRWNU/edit?usp=sharing)
+The rules for my project : [My Contract](https://docs.google.com/document/d/1UTSV1t0Nx7YHA0ebtnPE1au1uPkTvLWuBPCwAwVRWNU/edit?usp=sharing)
 
 | Day | Notes | Problem |
 |-|-|-|
