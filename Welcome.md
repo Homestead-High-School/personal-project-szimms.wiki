@@ -6,6 +6,3 @@ We have gone very in-depth into the programming language of Java. We ended up fi
 
 Follow along with my journey down below! ⬇️
 
-| Day | Notes | Problem |
-|-|-|-|
-|1|test|goodbye|
