@@ -11,8 +11,8 @@ Welcome to my daily log for my learning.
 # Week 2
 | Week | Notes | Summary |
 |-|-|-|
-|2|[Notes](https://docs.google.com/document/d/1ljSzBmzEGIWwqM40fy54FYtJa9mm8pe3By6clDN0UC0/edit?usp=sharing)|Completed level 3 of the Intern base. <br> I learned about POST requests and the curl command |
+|2|[Notes](https://docs.google.com/document/d/1ljSzBmzEGIWwqM40fy54FYtJa9mm8pe3By6clDN0UC0/edit?usp=sharing)|Completed levels 1 - 3 of the Headquarters base. <br> I learned about manipulating web applications, encryption types, and manipulating files.  |
 # Week 3
 Week | Notes | Summary |
 |-|-|-|
-|3|[Notes](https://docs.google.com/document/d/1ljSzBmzEGIWwqM40fy54FYtJa9mm8pe3By6clDN0UC0/edit?usp=sharing)|Completed level 3 of the Intern base. <br> I learned about POST requests and the curl command |
+|3|[Notes](https://docs.google.com/document/d/1ljSzBmzEGIWwqM40fy54FYtJa9mm8pe3By6clDN0UC0/edit?usp=sharing)|Completed levels 4-6 of the Headquarters base. <br>I learned about ssh and some basic linux commands. Manipulating files, manipulating URL’s, phishing and SQL Injection |
