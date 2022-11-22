@@ -9,6 +9,10 @@ Welcome to my daily log for my learning.
 |4|[Notes](https://docs.google.com/document/d/1ljSzBmzEGIWwqM40fy54FYtJa9mm8pe3By6clDN0UC0/edit?usp=sharing)|I tried setting up VirtualBox on my m1 mac to have access to a virtual Kali Linux Machine, however, it was unable to work.<br> So instead I used UTM to get my Kali Machine |
 |5|[Notes](https://docs.google.com/document/d/1ljSzBmzEGIWwqM40fy54FYtJa9mm8pe3By6clDN0UC0/edit?usp=sharing)|I updated my virtual machine so I could have a universal clipboard between environments to make my work more efficient |
 # Week 2
-| Day | Notes | Summary |
+| Week | Notes | Summary |
 |-|-|-|
-|6|[Notes](https://docs.google.com/document/d/1ljSzBmzEGIWwqM40fy54FYtJa9mm8pe3By6clDN0UC0/edit?usp=sharing)|Completed level 3 of the Intern base. <br> I learned about POST requests and the curl command |
+|2|[Notes](https://docs.google.com/document/d/1ljSzBmzEGIWwqM40fy54FYtJa9mm8pe3By6clDN0UC0/edit?usp=sharing)|Completed level 3 of the Intern base. <br> I learned about POST requests and the curl command |
+# Week 3
+Week | Notes | Summary |
+|-|-|-|
+|3|[Notes](https://docs.google.com/document/d/1ljSzBmzEGIWwqM40fy54FYtJa9mm8pe3By6clDN0UC0/edit?usp=sharing)|Completed level 3 of the Intern base. <br> I learned about POST requests and the curl command |
